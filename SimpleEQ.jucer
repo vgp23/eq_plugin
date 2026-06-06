@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<JUCERPROJECT id="E5OGTk" name="SimpleEQ" projectType="audioplug" useAppConfig="0"
+<JUCERPROJECT id="fKOVS7" name="SimpleEQ" projectType="audioplug" useAppConfig="0"
               addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1">
-  <MAINGROUP id="iso0qq" name="SimpleEQ">
-    <GROUP id="{00F9EB7D-ECB3-D561-E373-3FB1BC5F1EAF}" name="Source">
-      <FILE id="uWBKSv" name="PluginProcessor.cpp" compile="1" resource="0"
+  <MAINGROUP id="uYmd68" name="SimpleEQ">
+    <GROUP id="{F237D6EA-C60F-E575-225D-AB75D99743B5}" name="Source">
+      <FILE id="G8QFMO" name="PluginProcessor.cpp" compile="1" resource="0"
             file="Source/PluginProcessor.cpp"/>
-      <FILE id="nmfZ9e" name="PluginProcessor.h" compile="0" resource="0"
+      <FILE id="aP6LPI" name="PluginProcessor.h" compile="0" resource="0"
             file="Source/PluginProcessor.h"/>
-      <FILE id="ProZ3u" name="PluginEditor.cpp" compile="1" resource="0"
+      <FILE id="G7BEi5" name="PluginEditor.cpp" compile="1" resource="0"
             file="Source/PluginEditor.cpp"/>
-      <FILE id="i2maQ4" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+      <FILE id="bHys6a" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
     </GROUP>
   </MAINGROUP>
   <MODULES>
